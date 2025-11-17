@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BuildCalc</string>
+
+    <string name="nav_material">Material Est.</string>
+    <string name="nav_tile">Tile/Marble</string>
+    <string name="nav_paint">Paint Coverage</string>
+    <string name="nav_interior">Interior Budget</string>
+
+    <string name="calculate">CALCULATE</string>
+    <string name="reset">RESET</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+
+    <string name="material_result">Materials: --</string>
+    <string name="tile_result">Area result: --</string>
+    <string name="paint_result">Paint needed: --</string>
+    <string name="interior_result">Budget: --</string>
+
+    <string name="unit_sq_m">m²</string>
+</resources>
